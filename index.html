@@ -1,0 +1,946 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harsh Verma — Design Engineer &amp; AdTech Solutions CV</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ADC6FF',
+        'on-primary': '#002E6A',
+        'primary-container': '#4D8EFF',
+        'on-primary-container': '#001C46',
+        'primary-20': '#002E6A',
+        'primary-10': '#001A42',
+        'secondary': '#B1C6F9',
+        'on-secondary': '#182F59',
+        'secondary-container': '#304671',
+        'on-secondary-container': '#E1E2EC',
+        'tertiary': '#4EDEA3',
+        'on-tertiary': '#003824',
+        'tertiary-container': '#005236',
+        'on-tertiary-container': '#BEFFDB',
+        'background': '#10131A',
+        'on-background': '#E1E2EC',
+        'surface': '#10131A',
+        'surface-container-lowest': '#0B0E15',
+        'surface-container-low': '#191B23',
+        'surface-container': '#1D2027',
+        'surface-container-high': '#272A31',
+        'surface-container-highest': '#32353C',
+        'on-surface': '#E1E2EC',
+        'on-surface-variant': '#C2C6D6',
+        'outline': '#8C909F',
+        'outline-variant': '#424754',
+        'inverse-surface': '#E1E2EC',
+        'inverse-on-surface': '#2E3038',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.4px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.7px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    .bg-dot-grid {
+      background-image: radial-gradient(rgba(173, 198, 255, 0.12) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes cardPopIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.99);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes toastSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-enter {
+      animation: fadeSlideUp 380ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+
+    .animate-delay-1 { animation-delay: 50ms; }
+    .animate-delay-2 { animation-delay: 100ms; }
+    .animate-delay-3 { animation-delay: 150ms; }
+    .animate-delay-4 { animation-delay: 200ms; }
+
+    .animate-card-in {
+      animation: cardPopIn 220ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+
+    .animate-toast-in {
+      animation: toastSlideUp 180ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+
+    .role-card,
+    .bento-metric {
+      transition: transform 160ms ease-out, border-color 160ms ease-out;
+    }
+
+    .role-card:hover,
+    .bento-metric:hover {
+      transform: translateY(-2px);
+    }
+
+    .chevron-icon {
+      transition: transform 160ms ease-out;
+    }
+
+    .chevron-rotated {
+      transform: rotate(180deg);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-enter,
+      .animate-card-in,
+      .animate-toast-in {
+        animation: none !important;
+      }
+      .role-card,
+      .bento-metric,
+      .chevron-icon {
+        transition: none !important;
+      }
+      .role-card:hover,
+      .bento-metric:hover {
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-20 selection:text-primary bg-dot-grid">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-surface-container-lowest/95 border-b border-outline-variant/60">
+      <div id="scroll-progress" class="h-0.5 bg-primary w-full origin-left scale-x-0 transition-transform duration-state-change ease-state-change"></div>
+      <div class="max-w-6xl mx-auto px-6 md:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface-container border border-outline-variant font-mono text-mono-md text-primary">&lt;HV/&gt;</span>
+          <span class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">Harsh Verma</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant hidden sm:inline">~/harsh-verma/cv</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary sections" class="hidden md:flex items-center gap-6">
+          <a href="#experience" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change">01.experience</a>
+          <a href="#stack" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change">02.stack</a>
+          <a href="#credentials" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant hover:text-primary transition-colors duration-state-change">03.credentials</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <a href="https://www.linkedin.com/in/harsh-sahdev-35195212b" target="_blank" rel="noopener noreferrer" aria-label="View LinkedIn profile" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 h-9 bg-surface-container-low text-on-surface border border-outline-variant px-3 sm:px-4 rounded-sm hover:border-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg hidden sm:inline">LinkedIn</span>
+          </a>
+
+          <button id="copy-email-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="copyContactEmail()" class="inline-flex items-center justify-center gap-2 h-9 bg-primary text-on-primary px-3.5 sm:px-4 rounded-sm hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg" id="copy-email-label">Copy Email</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 max-w-6xl w-full mx-auto px-6 md:px-8 py-8 md:py-10 flex flex-col gap-8">
+
+      <!-- Architectural Hero Card with Profile / cv.json Switcher -->
+      <section aria-labelledby="hero-name" class="animate-enter bg-surface-container-low rounded p-6 md:p-8 border border-outline-variant/70 flex flex-col gap-6">
+        <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6">
+          <div class="flex flex-col gap-4 max-w-3xl flex-1">
+            <div class="flex flex-wrap items-center justify-between gap-3 animate-enter animate-delay-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">terminal</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Senior TSE · Teads India</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant border border-outline-variant/60">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Gurugram, IN</span>
+                </span>
+              </div>
+
+              <!-- Interactive Profile / cv.json Switcher -->
+              <div class="inline-flex items-center p-1 rounded bg-surface-container-lowest border border-outline-variant/70" role="tablist" aria-label="Hero view mode">
+                <button id="tab-profile" type="button" role="tab" aria-selected="true" onclick="switchHeroMode(&#39;profile&#39;)" class="px-3 py-1 rounded-sm font-mono text-mono-sm bg-primary text-on-primary transition-colors duration-state-change cursor-pointer">Profile</button>
+                <button id="tab-json" type="button" role="tab" aria-selected="false" onclick="switchHeroMode(&#39;json&#39;)" class="px-3 py-1 rounded-sm font-mono text-mono-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change cursor-pointer">cv.json</button>
+              </div>
+            </div>
+
+            <!-- Mode 1: Profile View -->
+            <div id="hero-profile-view" class="flex flex-col gap-3">
+              <h1 id="hero-name" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="animate-enter animate-delay-2 font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Harsh Verma</h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="animate-enter animate-delay-3 font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+                Senior Technical Solutions Engineer with 8+ years architecting programmatic ad systems—bridging low-latency client-side code (Prebid.js, VAST, custom ad tags) with server-to-server pipelines, DSP/SSP integrations, and SQL/Python analytics across Teads, Criteo, Outbrain, and Admitad.
+              </p>
+            </div>
+
+            <!-- Mode 2: cv.json Code Spec View -->
+            <div id="hero-json-view" class="hidden flex-col gap-3 bg-surface-container-lowest rounded border border-outline-variant/70 p-4 overflow-x-auto">
+              <div class="flex items-center justify-between gap-2 pb-2 border-b border-outline-variant/50">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">harsh_verma_2026.json</span>
+                <button type="button" onclick="copyJsonSpec()" class="inline-flex items-center gap-1 text-primary hover:text-on-surface font-mono text-mono-sm cursor-pointer">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                  <span id="copy-json-label">Copy JSON</span>
+                </button>
+              </div>
+              <pre class="font-mono text-mono-sm text-on-surface leading-relaxed"><code>{
+  <span class="text-primary">&#34;name&#34;</span>: <span class="text-tertiary">&#34;Harsh Verma&#34;</span>,
+  <span class="text-primary">&#34;role&#34;</span>: <span class="text-tertiary">&#34;Senior Technical Solutions Engineer @ Teads India&#34;</span>,
+  <span class="text-primary">&#34;experience_years&#34;</span>: <span class="text-secondary">8</span>,
+  <span class="text-primary">&#34;core_protocols&#34;</span>: [<span class="text-tertiary">&#34;DSP/SSP&#34;</span>, <span class="text-tertiary">&#34;Prebid.js&#34;</span>, <span class="text-tertiary">&#34;VAST&#34;</span>, <span class="text-tertiary">&#34;S2S Postbacks&#34;</span>],
+  <span class="text-primary">&#34;languages&#34;</span>: [<span class="text-tertiary">&#34;Python&#34;</span>, <span class="text-tertiary">&#34;SQL&#34;</span>, <span class="text-tertiary">&#34;JavaScript&#34;</span>, <span class="text-tertiary">&#34;HTML5/CSS3&#34;</span>],
+  <span class="text-primary">&#34;platforms&#34;</span>: [<span class="text-tertiary">&#34;Teads&#34;</span>, <span class="text-tertiary">&#34;Criteo&#34;</span>, <span class="text-tertiary">&#34;Outbrain&#34;</span>, <span class="text-tertiary">&#34;Admitad&#34;</span>],
+  <span class="text-primary">&#34;contact&#34;</span>: <span class="text-tertiary">&#34;harshsahdev07@gmail.com&#34;</span>
+}</code></pre>
+            </div>
+          </div>
+
+          <!-- Direct Contact Terminal Card -->
+          <div class="animate-enter animate-delay-3 bg-surface-container-lowest rounded p-5 border border-outline-variant/70 flex flex-col gap-3 lg:min-w-72 shrink-0">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase tracking-wider">endpoints</span>
+              <span class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-tertiary">
+                <span class="w-2 h-2 rounded-full bg-tertiary"></span>
+                <span>active</span>
+              </span>
+            </div>
+            <div class="flex flex-col gap-2.5">
+              <a href="mailto:harshsahdev07@gmail.com" class="inline-flex items-center gap-2.5 text-on-surface hover:text-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">mail</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">harshsahdev07@gmail.com</span>
+              </a>
+              <a href="mailto:mr.harshsahdev@gmail.com" class="inline-flex items-center gap-2.5 text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">alternate_email</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">mr.harshsahdev@gmail.com</span>
+              </a>
+              <a href="tel:+919017542023" class="inline-flex items-center gap-2.5 text-on-surface hover:text-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">+91 90175 42023</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento Career Metrics Strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4 border-t border-outline-variant/60">
+          <div class="bento-metric animate-enter animate-delay-1 bg-surface-container-lowest rounded p-4 border border-outline-variant/60 flex flex-col gap-1">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums"><span class="count-up" data-target="8" data-suffix="+">8+</span> Years</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">AdTech &amp; Web Systems</span>
+          </div>
+          <div class="bento-metric animate-enter animate-delay-2 bg-surface-container-lowest rounded p-4 border border-outline-variant/60 flex flex-col gap-1">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums"><span class="count-up" data-target="4" data-suffix>4</span> Platforms</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Teads · Criteo · Outbrain · Admitad</span>
+          </div>
+          <div class="bento-metric animate-enter animate-delay-3 bg-surface-container-lowest rounded p-4 border border-outline-variant/60 flex flex-col gap-1">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">DSP / SSP &amp; S2S</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Prebid.js · VAST · OpenWrap</span>
+          </div>
+          <div class="bento-metric animate-enter animate-delay-4 bg-surface-container-lowest rounded p-4 border border-outline-variant/60 flex flex-col gap-1">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-tertiary tabular-nums"><span class="count-up" data-target="10" data-suffix>10</span> Verified</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Google · Cloud · IBM · UCSD</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main 2-Column Asymmetric Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left Column: Experience & Impact (8 cols) -->
+        <section id="experience" aria-labelledby="experience-heading" class="lg:col-span-8 flex flex-col gap-6">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">01 // CAREER_LOG</span>
+            <h2 id="experience-heading" data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Experience &amp; Architecture</h2>
+          </div>
+
+          <!-- Interactive Domain Filter Pills -->
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter experience by technical domain">
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" data-filter="all" onclick="filterExperience(&#39;all&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary text-on-primary border border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">all (6)</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="dsp" onclick="filterExperience(&#39;dsp&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">dsp-ssp-bidding</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="s2s" onclick="filterExperience(&#39;s2s&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">s2s-attribution</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="analytics" onclick="filterExperience(&#39;analytics&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">sql-analytics</span>
+            </button>
+
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="web" onclick="filterExperience(&#39;web&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">web-engineering</span>
+            </button>
+          </div>
+
+          <!-- Role Cards List -->
+          <div class="flex flex-col gap-4" id="experience-list">
+
+            <!-- Role 1: Teads Senior TSE -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-domains="dsp s2s web" class="role-card bg-surface-container-low rounded p-6 border border-outline-variant/70 hover:border-primary/60 flex flex-col gap-4">
+              <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Senior Technical Solutions Engineer</h3>
+                    <span class="px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-mono text-mono-sm">HEAD</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Teads India Advertising Pvt Ltd · Gurugram</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums shrink-0">2026-03 → Present</span>
+              </header>
+
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-variant list-disc pl-5">
+                <li>Manage technical onboarding and integration of major global media companies for programmatic omnichannel advertising platforms.</li>
+                <li>Build customized ad tags and coordinate high-traffic, low-latency video ad integrations across web and mobile surfaces.</li>
+                <li>Provide advanced technical support for Outbrain platforms, covering campaign setup, pixel implementation, and S2S/client-side conversion tracking.</li>
+              </ul>
+
+              <div class="hidden extra-bullets flex-col gap-2 text-body-md text-on-surface-variant">
+                <ul class="flex flex-col gap-2 list-disc pl-5">
+                  <li>Collaborate with product and engineering teams on beta testing and implementing new DSP and SSP platform features.</li>
+                  <li>Develop strategic third-party vendor integrations with DSP infrastructure and partner with HQ engineering to resolve complex issues.</li>
+                  <li>Implement solutions across DSP, SSP, header bidding, programmatic advertising, and VAST protocols while optimizing publisher workflows.</li>
+                </ul>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-outline-variant/50">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">DSP/SSP</span>
+                  <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">VAST</span>
+                  <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Outbrain S2S</span>
+                  <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Header Bidding</span>
+                </div>
+                <button type="button" onclick="toggleRoleDetails(this)" class="inline-flex items-center gap-1 text-primary hover:text-on-surface font-mono text-mono-sm cursor-pointer">
+                  <span>+3 details</span>
+                  <span class="material-symbols-outlined text-title-md chevron-icon" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Role 2: Teads TSE II -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-domains="dsp web" class="role-card bg-surface-container-low rounded p-6 border border-outline-variant/70 hover:border-primary/60 flex flex-col gap-4">
+              <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Technical Solutions Engineer II</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Teads India Advertising Pvt Ltd · Gurugram</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2025-03 → 2026-02</span>
+              </header>
+
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-variant list-disc pl-5">
+                <li>Managed technical onboarding and integration of media companies for programmatic omnichannel advertising platforms.</li>
+                <li>Built customized ad tags and developed client-side code solutions to troubleshoot technical issues across web and mobile.</li>
+                <li>Provided technical support for campaign setup, pixel implementation, conversion tracking optimization, and new DSP/SSP feature rollouts.</li>
+              </ul>
+
+              <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-outline-variant/50">
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Ad Tags</span>
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Video Ads</span>
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Pixel Tracking</span>
+              </div>
+            </article>
+
+            <!-- Role 3: Teads TSE -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-domains="dsp" class="role-card bg-surface-container-low rounded p-6 border border-outline-variant/70 hover:border-primary/60 flex flex-col gap-4">
+              <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Technical Solutions Engineer</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Teads India Advertising Pvt Ltd · Gurugram</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2023-06 → 2025-02</span>
+              </header>
+
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-variant list-disc pl-5">
+                <li>Assisted in technical onboarding and integration of media companies for programmatic advertising platforms.</li>
+                <li>Supported ad tag implementation, pixel tracking setups, and campaign performance troubleshooting.</li>
+              </ul>
+
+              <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-outline-variant/50">
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Onboarding</span>
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Tag Implementation</span>
+              </div>
+            </article>
+
+            <!-- Role 4: Criteo India -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-domains="dsp s2s analytics" class="role-card bg-surface-container-low rounded p-6 border border-outline-variant/70 hover:border-primary/60 flex flex-col gap-4">
+              <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Technical Solutions Engineer</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Criteo India Pvt Ltd · Gurugram</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2021-07 → 2023-06</span>
+              </header>
+
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-variant list-disc pl-5">
+                <li>Drove revenue growth through full-lifecycle technical onboarding (pre-sales to post-launch) and simplified integrations for strategic clients.</li>
+                <li>Managed Mobile Measurement Partner (MMP) integrations across AppsFlyer, Branch, Adjust, and Affise for attribution accuracy.</li>
+                <li>Used SQL Marketplace and Vertica to audit data partner pixels, resolve reporting discrepancies, and optimize programmatic display delivery.</li>
+              </ul>
+
+              <div class="hidden extra-bullets flex-col gap-2 text-body-md text-on-surface-variant">
+                <ul class="flex flex-col gap-2 list-disc pl-5">
+                  <li>Configured third-party pixels and postbacks alongside Criteo pixels to track campaign metrics precisely.</li>
+                  <li>Delivered internal technical training programs to sales and campaign management teams and collaborated with engineering on bug resolution.</li>
+                  <li>Managed large digital advertising portfolios and third-party vendor integrations with the DSP ecosystem to exceed client KPIs.</li>
+                </ul>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-outline-variant/50">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">AppsFlyer/Adjust</span>
+                  <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">SQL/Vertica</span>
+                  <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Postbacks</span>
+                </div>
+                <button type="button" onclick="toggleRoleDetails(this)" class="inline-flex items-center gap-1 text-primary hover:text-on-surface font-mono text-mono-sm cursor-pointer">
+                  <span>+3 details</span>
+                  <span class="material-symbols-outlined text-title-md chevron-icon" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Role 5: Admitad Media -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-domains="s2s analytics" class="role-card bg-surface-container-low rounded p-6 border border-outline-variant/70 hover:border-primary/60 flex flex-col gap-4">
+              <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Technical Solutions Engineer</h3>
+                    <span class="px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-mono text-mono-sm">Q3 Award</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Admitad Media Pvt Ltd · Gurugram</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2020-01 → 2021-06</span>
+              </header>
+
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-variant list-disc pl-5">
+                <li>Led technical onboarding, API integrations, and tag implementations for strategic affiliate network clients from pre-sales to launch.</li>
+                <li>Authored standardized integration methodologies and solved complex tracking setups to accelerate client activation.</li>
+                <li>Identified technical upsell opportunities and collaborated with global cross-functional teams to maximize client ROI.</li>
+              </ul>
+
+              <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-outline-variant/50">
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">REST APIs</span>
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">Affiliate S2S</span>
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">E-Commerce Tags</span>
+              </div>
+            </article>
+
+            <!-- Role 6: Tech Timers -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-domains="web analytics" class="role-card bg-surface-container-low rounded p-6 border border-outline-variant/70 hover:border-primary/60 flex flex-col gap-4">
+              <header class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Web Developer</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tech Timers · Gurugram</p>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2018-03 → 2020-01</span>
+              </header>
+
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-variant list-disc pl-5">
+                <li>Designed and built responsive, database-driven web applications using HTML5, CSS3, JavaScript, jQuery, PHP, MySQL, and Bootstrap.</li>
+                <li>Conducted cross-browser compatibility testing and form validation to ensure data integrity and optimal performance.</li>
+              </ul>
+
+              <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-outline-variant/50">
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">JavaScript/HTML5</span>
+                <span class="px-2.5 py-0.5 rounded bg-surface-container text-primary font-mono text-mono-sm border border-outline-variant/50">PHP/MySQL</span>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Right Column: Technical Stack & Credentials (4 cols) -->
+        <aside class="lg:col-span-4 flex flex-col gap-8">
+
+          <!-- Technical Stack -->
+          <section id="stack" aria-labelledby="stack-heading" class="bg-surface-container-low rounded p-6 border border-outline-variant/70 flex flex-col gap-5">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">02 // STACK_MATRIX</span>
+              <h2 id="stack-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Technical Stack</h2>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <div class="flex flex-col gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-tertiary uppercase tracking-wider">Programmatic</span>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">DSP / SSP</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">RTB</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Header Bidding</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">VAST</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Prebid.js</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">OpenWrap</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">CTV</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2 pt-3 border-t border-outline-variant/50">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-tertiary uppercase tracking-wider">Engineering &amp; APIs</span>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Python</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">JavaScript</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">SQL / MySQL</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">REST APIs</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">S2S Postbacks</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Charles Proxy</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2 pt-3 border-t border-outline-variant/50">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-tertiary uppercase tracking-wider">Analytics &amp; BI</span>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">BI Looker</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Tableau</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">BigQuery</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Vertica</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Redash</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Sumo Logic</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2 pt-3 border-t border-outline-variant/50">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-tertiary uppercase tracking-wider">Platforms &amp; MMPs</span>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">GAM / GTM</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">AppsFlyer / Adjust</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Branch / Affise</span>
+                  <span class="px-2.5 py-1 rounded-sm bg-surface-container-lowest text-on-surface font-mono text-mono-sm border border-outline-variant/60">Shopify / Woo</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Accomplishments -->
+          <section id="credentials" aria-labelledby="accomplishments-heading" class="flex flex-col gap-3">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">03 // CREDENTIALS</span>
+            <h2 id="accomplishments-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Accomplishments</h2>
+            <article class="bg-surface-container-low rounded p-5 border border-outline-variant/70 flex flex-col gap-3">
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-title-lg text-tertiary shrink-0 mt-0.5" aria-hidden="true">emoji_events</span>
+                <div class="flex flex-col gap-0.5">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Employee of the Third Quarter FY 2020–21</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Admitad India</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 pt-3 border-t border-outline-variant/50">
+                <span class="material-symbols-outlined text-title-lg text-primary shrink-0 mt-0.5" aria-hidden="true">science</span>
+                <div class="flex flex-col gap-0.5">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">First Position — Science Project</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">College Competition</p>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Education -->
+          <section aria-labelledby="education-heading" class="bg-surface-container-low rounded p-6 border border-outline-variant/70 flex flex-col gap-4">
+            <h2 id="education-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Education</h2>
+            <div class="flex flex-col gap-4">
+              <div class="flex flex-col gap-0.5">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Master of Computer Application (MCA)</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2021–2023</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Guru Jambheshwar University · Incomplete</p>
+              </div>
+
+              <div class="flex flex-col gap-0.5 pt-3 border-t border-outline-variant/50">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">B.Sc. in Computer Science</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-tertiary shrink-0">Completed</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Government College Bhiwani · M.D. University</p>
+              </div>
+
+              <div class="flex flex-col gap-0.5 pt-3 border-t border-outline-variant/50">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Senior Secondary Certificate</h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums shrink-0">2014</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">T.I.T. Sen Sec School · Bhiwani, Haryana</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Certifications -->
+          <section aria-labelledby="certifications-heading" class="bg-surface-container-low rounded p-6 border border-outline-variant/70 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 id="certifications-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Certifications</h2>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums">10 verified</span>
+            </div>
+
+            <ul class="flex flex-col gap-2.5 text-body-md text-on-surface-variant">
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Google Cloud Fundamentals: Core Infrastructure — Google Cloud</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Crash Course on Python — Google</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Data Structures — University of California San Diego</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>React: Creating and Hosting a Full-Stack Site — LinkedIn Learning</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Building a Website with Node.js and Express.js — LinkedIn Learning</span>
+              </li>
+            </ul>
+
+            <ul id="extra-certs" class="hidden flex-col gap-2.5 text-body-md text-on-surface-variant">
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Introduction to Digital Transformation with Google Cloud — Google Cloud</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Google Universal Analytics Essential Training — LinkedIn Learning (2020)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Technical Support Fundamentals — Google</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Introduction to Web Development with HTML, CSS, JavaScript — IBM</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md text-tertiary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <span>Hands-on Introduction to Linux Commands &amp; Shell Scripting — IBM</span>
+              </li>
+            </ul>
+
+            <button id="toggle-certs-btn" type="button" onclick="toggleCerts(this)" class="inline-flex items-center gap-1 text-primary hover:text-on-surface font-mono text-mono-sm self-start cursor-pointer">
+              <span>+5 more certifications</span>
+              <span class="material-symbols-outlined text-title-md chevron-icon" aria-hidden="true">expand_more</span>
+            </button>
+          </section>
+
+        </aside>
+
+      </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant/60 mt-8">
+      <div class="max-w-6xl mx-auto px-6 md:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface">Harsh Verma · Public CV</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Gurugram, India · Senior Technical Solutions Engineer</span>
+        </div>
+        <button type="button" onclick="copyContactEmail()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-sm bg-primary text-on-primary font-mono text-mono-sm hover:bg-primary-container transition-colors duration-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          <span>harshsahdev07@gmail.com</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Copy Toast Notification -->
+  <div id="copy-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-4 py-2.5 rounded shadow-lg items-center gap-2 animate-toast-in">
+    <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm" id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <script>
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function updateScrollProgress() {
+      const bar = document.getElementById('scroll-progress');
+      if (!bar) return;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+      bar.style.transform = 'scaleX(' + progress.toFixed(4) + ')';
+    }
+
+    window.addEventListener('scroll', () => {
+      window.requestAnimationFrame(updateScrollProgress);
+    }, { passive: true });
+
+    function animateCountUps() {
+      if (prefersReducedMotion) return;
+      const counters = document.querySelectorAll('.count-up');
+      counters.forEach(el => {
+        const target = parseInt(el.getAttribute('data-target') || '0', 10);
+        const suffix = el.getAttribute('data-suffix') || '';
+        if (!target) return;
+        const duration = 600;
+        const start = performance.now();
+        function step(now) {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = Math.round(eased * target) + suffix;
+          if (t < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.textContent = target + suffix;
+          }
+        }
+        requestAnimationFrame(step);
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      updateScrollProgress();
+      animateCountUps();
+    });
+
+    function switchHeroMode(mode) {
+      const profileView = document.getElementById('hero-profile-view');
+      const jsonView = document.getElementById('hero-json-view');
+      const tabProfile = document.getElementById('tab-profile');
+      const tabJson = document.getElementById('tab-json');
+      if (!profileView || !jsonView) return;
+
+      if (mode === 'json') {
+        profileView.classList.add('hidden');
+        jsonView.classList.remove('hidden');
+        jsonView.classList.add('flex', 'animate-card-in');
+        tabJson.classList.add('bg-primary', 'text-on-primary');
+        tabJson.classList.remove('text-on-surface-variant');
+        tabJson.setAttribute('aria-selected', 'true');
+        tabProfile.classList.remove('bg-primary', 'text-on-primary');
+        tabProfile.classList.add('text-on-surface-variant');
+        tabProfile.setAttribute('aria-selected', 'false');
+      } else {
+        jsonView.classList.add('hidden');
+        jsonView.classList.remove('flex', 'animate-card-in');
+        profileView.classList.remove('hidden');
+        profileView.classList.add('animate-card-in');
+        tabProfile.classList.add('bg-primary', 'text-on-primary');
+        tabProfile.classList.remove('text-on-surface-variant');
+        tabProfile.setAttribute('aria-selected', 'true');
+        tabJson.classList.remove('bg-primary', 'text-on-primary');
+        tabJson.classList.add('text-on-surface-variant');
+        tabJson.setAttribute('aria-selected', 'false');
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('copy-toast');
+      const msgEl = document.getElementById('toast-message');
+      if (msgEl) msgEl.textContent = msg;
+      if (toast) {
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 2200);
+      }
+    }
+
+    function copyContactEmail() {
+      const email = 'harshsahdev07@gmail.com';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).catch(() => {});
+      }
+      const btnLabel = document.getElementById('copy-email-label');
+      if (btnLabel) {
+        btnLabel.textContent = 'Copied!';
+        setTimeout(() => { btnLabel.textContent = 'Copy Email'; }, 2000);
+      }
+      showToast('Copied: ' + email);
+    }
+
+    function copyJsonSpec() {
+      const jsonText = JSON.stringify({
+        name: "Harsh Verma",
+        role: "Senior Technical Solutions Engineer @ Teads India",
+        experience_years: 8,
+        core_protocols: ["DSP/SSP", "Prebid.js", "VAST", "S2S Postbacks"],
+        languages: ["Python", "SQL", "JavaScript", "HTML5/CSS3"],
+        platforms: ["Teads", "Criteo", "Outbrain", "Admitad"],
+        contact: "harshsahdev07@gmail.com"
+      }, null, 2);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(jsonText).catch(() => {});
+      }
+      const label = document.getElementById('copy-json-label');
+      if (label) {
+        label.textContent = 'Copied';
+        setTimeout(() => { label.textContent = 'Copy JSON'; }, 1800);
+      }
+      showToast('Copied cv.json');
+    }
+
+    function filterExperience(domain, activeBtn) {
+      const chips = document.querySelectorAll('.filter-chip');
+      chips.forEach(chip => {
+        const isActive = chip === activeBtn;
+        chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        if (isActive) {
+          chip.classList.remove('bg-surface-container-low', 'text-on-surface-variant', 'border-outline-variant');
+          chip.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+        } else {
+          chip.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+          chip.classList.add('bg-surface-container-low', 'text-on-surface-variant', 'border-outline-variant');
+        }
+      });
+
+      const cards = document.querySelectorAll('.role-card');
+      let visibleIndex = 0;
+      cards.forEach(card => {
+        const domains = (card.getAttribute('data-domains') || '').split(' ');
+        card.classList.remove('animate-card-in');
+        if (domain === 'all' || domains.includes(domain)) {
+          card.classList.remove('hidden');
+          card.classList.add('flex');
+          if (!prefersReducedMotion) {
+            void card.offsetWidth;
+            card.style.animationDelay = (visibleIndex * 40) + 'ms';
+            card.classList.add('animate-card-in');
+          }
+          visibleIndex++;
+        } else {
+          card.classList.add('hidden');
+          card.classList.remove('flex');
+        }
+      });
+    }
+
+    function toggleRoleDetails(btn) {
+      const card = btn.closest('.role-card');
+      const extra = card ? card.querySelector('.extra-bullets') : null;
+      if (!extra) return;
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isHidden = extra.classList.contains('hidden');
+      if (isHidden) {
+        extra.classList.remove('hidden');
+        extra.classList.add('flex', 'animate-card-in');
+        btn.querySelector('span:first-child').textContent = 'Collapse';
+        if (icon) icon.classList.add('chevron-rotated');
+      } else {
+        extra.classList.add('hidden');
+        extra.classList.remove('flex', 'animate-card-in');
+        btn.querySelector('span:first-child').textContent = '+3 details';
+        if (icon) icon.classList.remove('chevron-rotated');
+      }
+    }
+
+    function toggleCerts(btn) {
+      const extra = document.getElementById('extra-certs');
+      if (!extra) return;
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isHidden = extra.classList.contains('hidden');
+      if (isHidden) {
+        extra.classList.remove('hidden');
+        extra.classList.add('flex', 'animate-card-in');
+        btn.querySelector('span:first-child').textContent = 'Show fewer';
+        if (icon) icon.classList.add('chevron-rotated');
+      } else {
+        extra.classList.add('hidden');
+        extra.classList.remove('flex', 'animate-card-in');
+        btn.querySelector('span:first-child').textContent = '+5 more certifications';
+        if (icon) icon.classList.remove('chevron-rotated');
+      }
+    }
+  </script>
+
+
+</body></html>
